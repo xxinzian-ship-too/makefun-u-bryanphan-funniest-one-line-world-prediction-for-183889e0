@@ -15,7 +15,7 @@ PREDICTION = (
     "doorbell will gossip with the neighbours, and both will still "
     "need a software update."
 )
-MAX_LEN = 180
+MAX_LEN = 180  # competition cap, characters, newline excluded
 
 
 def gate(line: str) -> str:
